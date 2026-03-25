@@ -1,0 +1,23 @@
+{
+  "categories": [
+    {
+      "id": "aba5ce19-4169-4589-8e67-a632eab9743b",
+      "name": "radiology",
+      "created_at": "2026-03-25T09:22:15.553Z"
+    }
+  ],
+  "medical_files": [
+    {
+      "id": "b0df647b-55d7-4fe3-8027-1b8a249153d2",
+      "title": "x-ray",
+      "category_id": "aba5ce19-4169-4589-8e67-a632eab9743b",
+      "category_name": "radiology",
+      "blob_url": "/uploads/medical/aba5ce19-4169-4589-8e67-a632eab9743b/206d7667-9c64-44b3-be6d-c02bb6decfcb-x-ray.jpg",
+      "download_url": "/uploads/medical/aba5ce19-4169-4589-8e67-a632eab9743b/206d7667-9c64-44b3-be6d-c02bb6decfcb-x-ray.jpg",
+      "content_type": "image/jpeg",
+      "original_name": "x-ray.jpg",
+      "size_bytes": 31408,
+      "created_at": "2026-03-25T09:22:28.963Z"
+    }
+  ]
+}
